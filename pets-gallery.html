@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thú cưng | PetAdopt</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            background: url('https://png.pngtree.com/background/20230319/original/pngtree-animal-background-multicolor-picture-image_2150767.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .overlay {
+            background: rgba(0,0,0,0.55);
+            min-height: 100vh;
+            padding: 40px 0;
+        }
+
+        .pet-card {
+            transition: 0.3s;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .pet-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+        }
+
+        .pet-img {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .title {
+            color: #FFD700;
+            font-weight: 700;
+        }
+
+        .footer-text {
+            color: #FFD700;
+            font-size: 22px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+    <!-- NAV -->
+    <div class="container text-center mb-4">
+        <a href="index.html" class="btn btn-warning">← Quay lại trang chủ</a>
+    </div>
+
+    <!-- TITLE -->
+    <div class="container text-center mb-5">
+        <h1 class="title">🐾 Thế giới thú cưng</h1>
+        <p class="text-white">
+            Chọn một người bạn đồng hành và thay đổi cuộc đời của họ
+        </p>
+    </div>
+
+    <!-- GALLERY -->
+    <section id="pet-list"></section>
+        <div class="row g-4">
+
+            <!-- PET 1 -->
+            <div class="col-md-3">
+                <div class="card pet-card">
+                    <img src="https://img5.thuthuatphanmem.vn/uploads/2021/12/27/hinh-nen-thu-cung-tuyet-dep_050543348.jpg" class="card-img-top pet-img">
+                    <div class="card-body text-center">
+                        <h5>Buddy</h5>
+                        <span class="badge bg-success">Available</span>
+                        <button class="btn btn-success w-100 mt-2">Nhận nuôi</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PET 2 -->
+            <div class="col-md-3">
+                <div class="card pet-card">
+                    <img src="https://img6.thuthuatphanmem.vn/uploads/2022/01/27/anh-cho-cung-cute_014112077.jpg" class="card-img-top pet-img">
+                    <div class="card-body text-center">
+                        <h5>Luna</h5>
+                        <span class="badge bg-warning text-dark">Pending</span>
+                        <button class="btn btn-success w-100 mt-2">Nhận nuôi</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PET 3 -->
+            <div class="col-md-3">
+                <div class="card pet-card">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.sOdsS5I-8vQAQnD-fUkemQHaEo?pid=Api&P=0&h=180" class="card-img-top pet-img">
+                    <div class="card-body text-center">
+                        <h5>Max</h5>
+                        <span class="badge bg-success">Available</span>
+                        <button class="btn btn-success w-100 mt-2">Nhận nuôi</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PET 4 -->
+            <div class="col-md-3">
+                <div class="card pet-card">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.N33mDpJfCyPAATAW85p0MAHaEo?pid=Api&P=0&h=180" class="card-img-top pet-img">
+                    <div class="card-body text-center">
+                        <h5>Milo</h5>
+                        <span class="badge bg-success">Available</span>
+                        <button class="btn btn-success w-100 mt-2">Nhận nuôi</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PET 5 -->
+            <div class="col-md-3">
+                <div class="card pet-card">
+                    <img src="https://img6.thuthuatphanmem.vn/uploads/2022/01/27/hinh-anh-thu-cung-cute-dep_014118054.jpg" class="card-img-top pet-img">
+                    <div class="card-body text-center">
+                        <h5>Kitty</h5>
+                        <span class="badge bg-warning text-dark">Pending</span>
+                        <button class="btn btn-success w-100 mt-2">Nhận nuôi</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PET 6 -->
+            <div class="col-md-3">
+                <div class="card pet-card">
+                    <img src="https://img5.thuthuatphanmem.vn/uploads/2021/12/27/anh-nen-thu-cung-dang-yeu-full-hd-tuyet-dep-cho-may-tinh_050617775.jpg" class="card-img-top pet-img">
+                    <div class="card-body text-center">
+                        <h5>Charlie</h5>
+                        <span class="badge bg-success">Available</span>
+                        <button class="btn btn-success w-100 mt-2">Nhận nuôi</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PET 7 -->
+            <div class="col-md-3">
+                <div class="card pet-card">
+                    <img src="https://img6.thuthuatphanmem.vn/uploads/2022/01/27/anh-thu-cung-cute-hai-huoc_014114027.jpg" class="card-img-top pet-img">
+                    <div class="card-body text-center">
+                        <h5>Bella</h5>
+                        <span class="badge bg-success">Available</span>
+                        <button class="btn btn-success w-100 mt-2">Nhận nuôi</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PET 8 -->
+            <div class="col-md-3">
+                <div class="card pet-card">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.Gwds9PUqCeHmYD8jBxX5OAHaEc?pid=Api&P=0&h=180" class="card-img-top pet-img">
+                    <div class="card-body text-center">
+                        <h5>Rocky</h5>
+                        <span class="badge bg-success">Available</span>
+                        <button class="btn btn-success w-100 mt-2">Nhận nuôi</button>
+                    </div>
+                </div>
+            </div>
+            </div>
+    </div>
+    <!-- CTA -->
+    <div class="container text-center mt-5">
+        <h3 class="footer-text">
+            Hãy trao yêu thương đến với các động vật cần một mái ấm
+        </h3>
+    </div>
+
+</div>
+</section>
+
+</body>
+</html>

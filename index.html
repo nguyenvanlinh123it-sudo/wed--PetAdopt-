@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PetAdopt | Kết nối nhận nuôi thú cưng</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success shadow sticky-top">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold d-flex align-items-center"
+                href="index.html">
+
+                <img
+                    src="https://adminnhh.vietnamphotographer.net/storage/photos/17/chinh-mau/chup-anh-cho-meo/chup-anh-cho-meo.jpg"
+                    width="45"
+                    height="45"
+                    class="rounded-circle me-2">
+
+                PetAdopt
+
+            </a>
+
+            <button class="navbar-toggler"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse"
+                id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+
+                        <a class="nav-link active"
+                            href="index.html">
+
+                            Trang chủ
+
+                        </a>
+
+                    </li>
+
+                    <li class="nav-item">
+
+                        <a class="nav-link"
+                            href="about.html">
+
+                            Giới thiệu
+
+                        </a>
+
+                    </li>
+
+                    <li class="nav-item">
+
+                        <a class="nav-link"
+                            href="pets-gallery.html">
+
+                            Thú cưng
+
+                        </a>
+
+                    </li>
+
+                    <li class="nav-item">
+
+                        <a class="nav-link"
+                            href="contact.html">
+
+                            Liên hệ
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section id="home"
+        class="hero">
+
+        <img
+            src="https://adminnhh.vietnamphotographer.net/storage/photos/17/chinh-mau/chup-anh-cho-meo/chup-anh-cho-meo.jpg"
+            class="img-fluid w-100 hero-image"
+            alt="Banner">
+
+        <div class="hero-content">
+
+            <div class="container">
+
+                <div class="row align-items-center">
+
+                    <div class="col-lg-6">
+
+                        <h1 class="display-4 fw-bold">
+
+                            Chúng tôi không chỉ cứu thú cưng —
+                            chúng tôi thay đổi cuộc đời chúng.
+
+                        </h1>
+
+                        <p class="lead mt-3">
+
+                            PetAdopt là nền tảng kết nối những sinh linh
+                            bị bỏ rơi với những con người sẵn sàng
+                            trao yêu thương.
+
+                        </p>
+
+                        <a href="#pets"
+                            class="btn btn-success btn-lg">
+
+                            Nhận nuôi ngay
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <div class="row g-4">
+
+    <!-- Card 1 -->
+    <div class="col-md-4">
+        <div class="card border-0 overflow-hidden position-relative">
+
+            <img src="card-bg.jpg"
+                 class="card-img"
+                 style="height:220px;object-fit:cover;">
+
+            <div class="card-img-overlay d-flex flex-column justify-content-center align-items-center text-white"
+                 style="background:rgba(0,0,0,.35);">
+
+                <i class="bi bi-heart-fill text-danger fs-1"></i>
+
+                <h3>Yêu thương</h3>
+
+                <p class="text-center">
+                    Mang đến mái ấm cho những thú cưng bị bỏ rơi.
+                </p>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-4">
+        <div class="card border-0 overflow-hidden position-relative">
+
+            <img src="card-bg.jpg"
+                 class="card-img"
+                 style="height:220px;object-fit:cover;">
+
+            <div class="card-img-overlay d-flex flex-column justify-content-center align-items-center text-white"
+                 style="background:rgba(0,0,0,.35);">
+
+                <i class="bi bi-house-heart-fill text-success fs-1"></i>
+
+                <h3>Mái ấm</h3>
+
+                <p class="text-center">
+                    Mỗi thú cưng đều cần một gia đình yêu thương.
+                </p>
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- Card 3 -->
+    <div class="col-md-4">
+        <div class="card border-0 overflow-hidden position-relative">
+
+            <img src="card-bg.jpg"
+                 class="card-img"
+                 style="height:220px;object-fit:cover;">
+
+            <div class="card-img-overlay d-flex flex-column justify-content-center align-items-center text-white"
+                 style="background:rgba(0,0,0,.35);">
+
+                <i class="bi bi-shield-check text-primary fs-1"></i>
+
+                <h3>Bảo vệ</h3>
+
+                <p class="text-center">
+                    Chung tay giảm số lượng động vật bị bỏ rơi.
+                </p>
+
+            </div>
+
+        </div>
+    </div>
+
+</div>
+        <!-- ================= PET FILTER ================= -->
+
+    <section id="pets" class="py-5 bg-light">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <h2 class="fw-bold">
+
+                    Tìm thú cưng phù hợp
+
+                </h2>
+
+                <p class="text-muted">
+
+                    Lọc theo nhu cầu của bạn
+
+                </p>
+
+            </div>
+
+            <div class="row g-3 mb-5">
+
+                <div class="col-lg-3">
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        class="form-control"
+                        placeholder="Tìm theo tên...">
+
+                </div>
+
+                <div class="col-lg-2">
+
+                    <select
+                        id="speciesFilter"
+                        class="form-select">
+
+                        <option value="">
+
+                            Tất cả loài
+
+                        </option>
+
+                        <option value="dog">
+
+                            Chó
+
+                        </option>
+
+                        <option value="cat">
+
+                            Mèo
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-lg-2">
+
+                    <select
+                        id="genderFilter"
+                        class="form-select">
+
+                        <option value="">
+
+                            Giới tính
+
+                        </option>
+
+                        <option value="male">
+
+                            Đực
+
+                        </option>
+
+                        <option value="female">
+
+                            Cái
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-lg-2">
+
+                    <select
+                        id="statusFilter"
+                        class="form-select">
+
+                        <option value="">
+
+                            Trạng thái
+
+                        </option>
+
+                        <option value="available">
+
+                            Sẵn sàng
+
+                        </option>
+
+                        <option value="pending">
+
+                            Đang chờ
+
+                        </option>
+
+                        <option value="adopted">
+
+                            Đã nhận nuôi
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="col-lg-3">
+
+                    <button
+                        id="resetFilter"
+                        class="btn btn-success w-100">
+
+                        nhận nuôi
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Loading -->
+
+            <div
+                id="loading"
+                class="text-center my-5 d-none">
+
+                <div class="spinner-border text-success"></div>
+
+                <p class="mt-3">
+
+                    Đang tải dữ liệu...
+
+                </p>
+
+            </div>
+
+            <!-- Pet List -->
+
+            <div
+                id="petList"
+                class="row">
+
+            </div>
+
+            <!-- Pagination -->
+
+            <div class="d-flex justify-content-center align-items-center mt-5">
+
+                <button
+                    id="prevPage"
+                    class="btn btn-outline-success me-3">
+
+                    <i class="bi bi-chevron-left"></i>
+
+                </button>
+
+                <span
+                    id="pageInfo"
+                    class="fw-bold">
+
+                    1 / 1
+
+                </span>
+
+                <button
+                    id="nextPage"
+                    class="btn btn-outline-success ms-3">
+
+                    <i class="bi bi-chevron-right"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+        <!-- ================= PET DETAIL MODAL ================= -->
+
+    <div class="modal fade"
+        id="petModal"
+        tabindex="-1">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h4 class="modal-title">
+
+                        Chi tiết thú cưng
+
+                    </h4>
+
+                    <button
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <div class="row">
+
+                        <div class="col-md-5">
+
+                            <img
+                                id="detailImage"
+                                src=""
+                                class="img-fluid rounded shadow w-100">
+
+                        </div>
+
+                        <div class="col-md-7">
+
+                            <h3
+                                id="detailName"
+                                class="fw-bold mb-3">
+
+                            </h3>
+
+                            <table class="table table-bordered">
+
+                                <tr>
+
+                                    <th width="35%">
+
+                                        Loài
+
+                                    </th>
+
+                                    <td id="detailSpecies"></td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <th>
+
+                                        Tuổi
+
+                                    </th>
+
+                                    <td id="detailAge"></td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <th>
+
+                                        Giới tính
+
+                                    </th>
+
+                                    <td id="detailGender"></td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <th>
+
+                                        Tiêm phòng
+
+                                    </th>
+
+                                    <td id="detailVaccinated"></td>
+
+                                </tr>
+
+                                <tr>
+
+                                    <th>
+
+                                        Trạng thái
+
+                                    </th>
+
+                                    <td id="detailStatus"></td>
+
+                                </tr>
+
+                            </table>
+
+                            <h5 class="mt-4">
+
+                                Mô tả
+
+                            </h5>
+
+                            <p
+                                id="detailDescription">
+
+                            </p>
+
+                            <button
+                                id="openAdoptionForm"
+                                class="btn btn-success w-100 mt-4">
+
+                                Nhận nuôi ngay
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ================= ADOPTION MODAL ================= -->
+
+    <div class="modal fade"
+        id="adoptionModal"
+        tabindex="-1">
+
+        <div class="modal-dialog modal-lg">
+
+            <div class="modal-content">
+
+                <form id="adoptionForm">
+
+                    <div class="modal-header">
+
+                        <h4 class="modal-title">
+
+                            Đăng ký nhận nuôi
+
+                        </h4>
+
+                        <button
+                            class="btn-close"
+                            data-bs-dismiss="modal">
+
+                        </button>
+
+                    </div>
+
+                    <div class="modal-body">
+
+                        <input
+                            type="hidden"
+                            id="petId">
+
+                        <input
+                            type="hidden"
+                            id="petName">
+
+                        <div class="row">
+
+                            <div class="col-md-6 mb-3">
+
+                                <label class="form-label">
+
+                                    Họ và tên
+
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="fullName"
+                                    class="form-control"
+                                    required>
+
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+
+                                <label class="form-label">
+
+                                    Email
+
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    class="form-control"
+                                    required>
+
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+
+                                <label class="form-label">
+
+                                    Số điện thoại
+
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="phone"
+                                    class="form-control"
+                                    required>
+
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+
+                                <label class="form-label">
+
+                                    Nghề nghiệp
+
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="occupation"
+                                    class="form-control">
+
+                            </div>
+
+                            <div class="col-12 mb-3">
+
+                                <label class="form-label">
+
+                                    Địa chỉ
+
+                                </label>
+
+                                <textarea
+                                    id="address"
+                                    rows="2"
+                                    class="form-control"></textarea>
+
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+
+                                <label class="form-label">
+
+                                    Kinh nghiệm nuôi
+
+                                </label>
+
+                                <select
+                                    id="experience"
+                                    class="form-select">
+
+                                    <option value="">
+
+                                        Chọn
+
+                                    </option>
+
+                                    <option>
+
+                                        Chưa có
+
+                                    </option>
+
+                                    <option>
+
+                                        Đã từng nuôi
+
+                                    </option>
+
+                                    <option>
+
+                                        Nhiều năm
+
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+
+                                <label class="form-label">
+
+                                    Lý do nhận nuôi
+
+                                </label>
+
+                                <textarea
+                                    id="reason"
+                                    rows="2"
+                                    class="form-control"></textarea>
+
+                            </div>
+                                                        <div class="col-12">
+
+                                <button
+                                    type="submit"
+                                    class="btn btn-success w-100">
+
+                                    Gửi đăng ký nhận nuôi
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= SUCCESS TOAST ================= -->
+
+    <div
+        class="toast-container position-fixed bottom-0 end-0 p-3">
+
+        <div
+            id="successToast"
+            class="toast align-items-center text-bg-success border-0">
+
+            <div class="d-flex">
+
+                <div class="toast-body">
+
+                    <i class="bi bi-check-circle-fill me-2"></i>
+
+                    Đăng ký nhận nuôi thành công!
+
+                </div>
+
+                <button
+                    class="btn-close btn-close-white me-2 m-auto"
+                    data-bs-dismiss="toast">
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= ERROR TOAST ================= -->
+
+    <div
+        class="toast-container position-fixed bottom-0 end-0 p-3"
+        style="margin-bottom:80px;">
+
+        <div
+            id="errorToast"
+            class="toast align-items-center text-bg-danger border-0">
+
+            <div class="d-flex">
+
+                <div class="toast-body">
+
+                    <i class="bi bi-x-circle-fill me-2"></i>
+
+                    Có lỗi xảy ra!
+
+                </div>
+
+                <button
+                    class="btn-close btn-close-white me-2 m-auto"
+                    data-bs-dismiss="toast">
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section
+        id="contact"
+        class="bg-success text-white py-5">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-lg-4">
+
+                    <h3>
+
+                        PetAdopt
+
+                    </h3>
+
+                    <p>
+
+                        Kết nối những trái tim yêu động vật
+                        với những thú cưng cần một mái ấm.
+
+                    </p>
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <h5>
+
+                        Liên hệ
+
+                    </h5>
+
+                    <p>
+
+                        <i class="bi bi-envelope-fill"></i>
+
+                        petadopt@gmail.com
+
+                    </p>
+
+                    <p>
+
+                        <i class="bi bi-telephone-fill"></i>
+
+                        0123 456 789
+
+                    </p>
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <h5>
+
+                        Theo dõi
+
+                    </h5>
+
+                    <p>
+
+                        <i class="bi bi-facebook"></i>
+
+                        Facebook
+
+                    </p>
+
+                    <p>
+
+                        <i class="bi bi-instagram"></i>
+
+                        Instagram
+
+                    </p>
+
+                    <p>
+
+                        <i class="bi bi-youtube"></i>
+
+                        Youtube
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer
+        class="bg-dark text-white text-center py-3">
+
+        © 2025 PetAdopt - All Rights Reserved
+
+    </footer>
+
+    <!-- Bootstrap -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- jQuery -->
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- JS -->
+
+    <script src="js/utils.js"></script>
+
+    <script src="js/api.js"></script>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
